@@ -1183,3 +1183,6 @@ video.reel-media, .reel video {
 .work { padding-block: clamp(80px, 10vw, 136px); }
 .about,
 .faq { padding-bottom: clamp(80px, 10vw, 136px); }
+
+/* Hero line: split evenly over two lines, no single word left alone */
+.hf .hero-line { text-wrap: balance; }
